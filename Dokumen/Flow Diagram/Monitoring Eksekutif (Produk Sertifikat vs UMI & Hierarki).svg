@@ -1,0 +1,164 @@
+
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 550" width="1200" height="550">
+              
+      <defs>
+        <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1" fill="#CBD5E1" />
+        </pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155" />
+        </marker>
+        <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626" />
+        </marker>
+        <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669" />
+        </marker>
+        <style>
+          .lbl-lane { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: #1E293B; letter-spacing: 0.03em; }
+          .lbl-title { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+          .lbl-sub { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; font-weight: 400; fill: #475569; }
+          .lbl-mono { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; fill: #1E3A8A; }
+          .lbl-dec { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; font-weight: 700; fill: #78350F; }
+          .lbl-edge { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; font-weight: 700; fill: #334155; }
+          .lbl-edge-red { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; font-weight: 700; fill: #DC2626; }
+          .lbl-edge-green { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; font-weight: 700; fill: #059669; }
+        </style>
+      </defs>
+    
+              <rect x="0" y="0" width="1200" height="550" fill="url(#dotGrid)" />
+          <rect x="0" y="0" width="1200" height="175" fill="rgba(248,250,252,0.55)" stroke="#94A3B8" stroke-width="1.2" />
+          <rect x="0" y="0" width="44" height="175" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2" />
+          <text x="22" y="87.5" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90, 22, 87.5)" class="lbl-lane">PEJABAT (L4–L6)</text>
+        
+          <rect x="0" y="175" width="1200" height="185" fill="rgba(255,255,255,0.4)" stroke="#94A3B8" stroke-width="1.2" />
+          <rect x="0" y="175" width="44" height="185" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2" />
+          <text x="22" y="267.5" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90, 22, 267.5)" class="lbl-lane">FILTER & AKSES</text>
+        
+          <rect x="0" y="360" width="1200" height="190" fill="rgba(248,250,252,0.55)" stroke="#94A3B8" stroke-width="1.2" />
+          <rect x="0" y="360" width="44" height="190" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2" />
+          <text x="22" y="455" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90, 22, 455)" class="lbl-lane">KARTU DINAMIS</text>
+        
+
+              <!-- LANE 1: PEJABAT -->
+              
+        <rect x="67" y="69" width="76" height="32" rx="16" fill="#0F172A" stroke="#0F172A" stroke-width="1.8" />
+        <text x="105" y="86" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">MULAI</text>
+      
+              
+        <rect x="177.5" y="57" width="175" height="56" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" />
+        <text x="265" y="78" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#0F172A;">Buka Menu Monitoring</text><text x="265" y="92" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">Cek Level Jabatan User</text>
+      
+              
+        <rect x="652.5" y="54" width="205" height="62" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+        <text x="755" y="78" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#1E3A8A;">Pilih Filter Chips Produk</text><text x="755" y="92" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">Semua | Sertifikat | UMI</text>
+      
+
+              <!-- LANE 2: FILTER & AKSES -->
+              
+        <polygon points="265,228 327.5,265 265,302 202.5,265" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6" />
+        <text x="265" y="258.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">Level Jabatan</text><text x="265" y="271.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">Pejabat?</text>
+      
+              
+        <rect x="392.5" y="198" width="185" height="48" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" />
+        <text x="485" y="215" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#0F172A;">L4 (Supervisor): Terkunci</text><text x="485" y="229" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">1 Cabang Sendiri</text>
+      
+              
+        <rect x="392.5" y="256" width="185" height="48" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" />
+        <text x="485" y="273" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#0F172A;">L5 (Pincab): 1 Cabang Penuh</text><text x="485" y="287" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">L6 (Direksi): Konsolidasi All</text>
+      
+              
+        <polygon points="755,228 820,265 755,302 690,265" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6" />
+        <text x="755" y="258.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">Saklar Sumber</text><text x="755" y="271.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">Aktif?</text>
+      
+
+              <!-- LANE 3: KARTU DINAMIS -->
+              
+        <rect x="360" y="421" width="210" height="68" rx="6" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.5" />
+        <text x="465" y="448" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#9F1239;">Kartu Status EOD CBS</text><text x="465" y="462" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">Cut-off 16.00 WIB • ALERT_RED</text>
+      
+              
+        <rect x="642.5" y="419" width="225" height="72" rx="6" fill="#ECFDF5" stroke="#059669" stroke-width="1.5" />
+        <text x="755" y="448" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#065F46;">KPI AO & SLA Pipeline (4 Tahap)</text><text x="755" y="462" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">Sertifikat (Hari) vs UMI (Jam)</text>
+      
+              
+        <rect x="927.5" y="421" width="195" height="68" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" />
+        <text x="1025" y="448" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#0F172A;">Kolektibilitas & Pastdue</text><text x="1025" y="462" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">DPD 1-30 • 31-90 • >90 NPL</text>
+      
+              
+        <rect x="1077" y="68" width="96" height="34" rx="17" fill="#ECFDF5" stroke="#059669" stroke-width="1.8" />
+        <text x="1125" y="86" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#065F46;">SELESAI</text>
+      
+
+              <!-- EDGES -->
+              
+        <polyline points="143,85 177,85" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+      
+              
+        <polyline points="265,113 265,228" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+      
+
+              <!-- Hierarchy Branches -->
+              
+        <polyline points="328,250 360,250 360,222 392,222" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+          <rect x="343.6" y="200" width="22.8" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="355" y="209" text-anchor="middle" dominant-baseline="middle" class="lbl-edge">L4</text>
+        
+      
+              
+        <polyline points="328,280 360,280 360,280 392,280" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+          <rect x="327.6" y="288" width="54.800000000000004" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="355" y="297" text-anchor="middle" dominant-baseline="middle" class="lbl-edge">L5 / L6</text>
+        
+      
+
+              <!-- Branch Scope to Product Filter -->
+              
+        <polyline points="578,222 615,222 615,85 652,85" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+      
+              
+        <polyline points="578,280 630,280 630,100 652,100" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+      
+
+              <!-- Product Filter to Source Check -->
+              
+        <polyline points="755,116 755,228" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+      
+
+              <!-- Dynamic Cards -->
+              
+        <polyline points="690,265 465,265 465,421" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+          <rect x="531.2" y="337" width="67.6" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="565" y="346" text-anchor="middle" dominant-baseline="middle" class="lbl-edge">CBS Aktif</text>
+        
+      
+              
+        <polyline points="755,302 755,419" fill="none" stroke="#059669" stroke-width="1.5"  marker-end="url(#arrowGreen)" />
+        
+          <rect x="761.6" y="352" width="86.80000000000001" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="805" y="361" text-anchor="middle" dominant-baseline="middle" class="lbl-edge-green">TOP Op Aktif</text>
+        
+      
+              
+        <polyline points="820,265 1025,265 1025,421" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+          <rect x="898.4" y="337" width="93.2" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="945" y="346" text-anchor="middle" dominant-baseline="middle" class="lbl-edge">Filter Produk</text>
+        
+      
+
+              <!-- Complete -->
+              
+        <polyline points="1025,421 1025,85 1077,85" fill="none" stroke="#059669" stroke-width="1.5"  marker-end="url(#arrowGreen)" />
+        
+      
+            </svg>
+          

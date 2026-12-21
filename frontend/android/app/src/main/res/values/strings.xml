@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">TOP Otorisasi</string>
+    <string name="title_activity_main">TOP Otorisasi</string>
+    <string name="package_name">id.co.operatorprima.topauth</string>
+    <string name="custom_url_scheme">id.co.operatorprima.topauth</string>
+</resources>

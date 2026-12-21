@@ -1,0 +1,191 @@
+
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" width="1200" height="540">
+              
+      <defs>
+        <pattern id="dotGrid" width="20" height="20" patternUnits="userSpaceOnUse">
+          <circle cx="2" cy="2" r="1" fill="#CBD5E1" />
+        </pattern>
+        <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#334155" />
+        </marker>
+        <marker id="arrowRed" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#DC2626" />
+        </marker>
+        <marker id="arrowGreen" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+          <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#059669" />
+        </marker>
+        <style>
+          .lbl-lane { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: #1E293B; letter-spacing: 0.03em; }
+          .lbl-title { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 12px; font-weight: 700; fill: #0F172A; }
+          .lbl-sub { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; font-weight: 400; fill: #475569; }
+          .lbl-mono { font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 600; fill: #1E3A8A; }
+          .lbl-dec { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 11px; font-weight: 700; fill: #78350F; }
+          .lbl-edge { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; font-weight: 700; fill: #334155; }
+          .lbl-edge-red { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; font-weight: 700; fill: #DC2626; }
+          .lbl-edge-green { font-family: 'Inter', 'Segoe UI', sans-serif; font-size: 10.5px; font-weight: 700; fill: #059669; }
+        </style>
+      </defs>
+    
+              <rect x="0" y="0" width="1200" height="540" fill="url(#dotGrid)" />
+          <rect x="0" y="0" width="1200" height="170" fill="rgba(248,250,252,0.55)" stroke="#94A3B8" stroke-width="1.2" />
+          <rect x="0" y="0" width="44" height="170" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2" />
+          <text x="22" y="85" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90, 22, 85)" class="lbl-lane">PENGGUNA</text>
+        
+          <rect x="0" y="170" width="1200" height="190" fill="rgba(255,255,255,0.4)" stroke="#94A3B8" stroke-width="1.2" />
+          <rect x="0" y="170" width="44" height="190" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2" />
+          <text x="22" y="265" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90, 22, 265)" class="lbl-lane">APLIKASI MOBILE</text>
+        
+          <rect x="0" y="360" width="1200" height="180" fill="rgba(248,250,252,0.55)" stroke="#94A3B8" stroke-width="1.2" />
+          <rect x="0" y="360" width="44" height="180" fill="#E2E8F0" stroke="#94A3B8" stroke-width="1.2" />
+          <text x="22" y="450" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90, 22, 450)" class="lbl-lane">AUTH SERVER</text>
+        
+
+              <!-- LANE 1: PENGGUNA (y: 0..170, center ~85) -->
+              
+        <rect x="72" y="48" width="86" height="34" rx="17" fill="#0F172A" stroke="#0F172A" stroke-width="1.8" />
+        <text x="115" y="66" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#FFFFFF;">MULAI</text>
+      
+              
+        <rect x="187.5" y="37" width="155" height="56" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" />
+        <text x="265" y="58" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#0F172A;">Input Company ID</text><text x="265" y="72" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">Aktivasi Perangkat</text>
+      
+              
+        <rect x="372.5" y="37" width="165" height="56" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" />
+        <text x="455" y="58" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#0F172A;">Input NIP & Password</text><text x="455" y="72" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">(Standar Sidik Jari)</text>
+      
+              
+        <rect x="777.5" y="36" width="175" height="58" rx="6" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5" />
+        <text x="865" y="58" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#1E3A8A;">Buat PIN 6-Digit Baru</text><text x="865" y="72" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">& Konfirmasi PIN</text>
+      
+
+              <!-- LANE 2: APLIKASI MOBILE (y: 170..360, center ~265) -->
+              
+        <rect x="577.5" y="198" width="175" height="64" rx="6" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.5" />
+        <text x="665" y="223" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#991B1B;">Account & Device Locked</text><text x="665" y="237" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#B91C1C;">Peringatan Hubungi Admin</text>
+      
+              
+        <polygon points="865,218 930,255 865,292 800,255" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6" />
+        <text x="865" y="248.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">requires_pin_</text><text x="865" y="261.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">setup == true?</text>
+      
+              
+        <rect x="1002.5" y="202" width="165" height="56" rx="6" fill="#ECFDF5" stroke="#059669" stroke-width="1.5" />
+        <text x="1085" y="223" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#065F46;">Masuk Beranda</text><text x="1085" y="237" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">Mode Pejabat / Admin</text>
+      
+              
+        <rect x="1035" y="306" width="100" height="32" rx="16" fill="#ECFDF5" stroke="#059669" stroke-width="1.8" />
+        <text x="1085" y="323" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#065F46;">SELESAI</text>
+      
+
+              <!-- LANE 3: AUTH SERVER (y: 360..540, center ~450) -->
+              
+        <polygon points="265,411 325,445 265,479 205,445" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6" />
+        <text x="265" y="438.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">Company ID</text><text x="265" y="451.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">Valid?</text>
+      
+              
+        <polygon points="455,408 520,445 455,482 390,445" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6" />
+        <text x="455" y="438.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">Password Benar</text><text x="455" y="451.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">& Tidak Locked?</text>
+      
+              
+        <polygon points="665,408 730,445 665,482 600,445" fill="#FFFBEB" stroke="#B45309" stroke-width="1.6" />
+        <text x="665" y="438.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">Gagal Login</text><text x="665" y="451.5" text-anchor="middle" dominant-baseline="middle" class="lbl-dec">>= 5x / PIN >= 3x?</text>
+      
+              
+        <rect x="777.5" y="417" width="175" height="56" rx="6" fill="#FFFFFF" stroke="#334155" stroke-width="1.5" />
+        <text x="865" y="438" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:11.5px;font-weight:700;fill:#0F172A;">Simpan Hash PIN</text><text x="865" y="452" text-anchor="middle" dominant-baseline="middle" style="font-family:Inter,sans-serif;font-size:10px;font-weight:400;fill:#475569;">requires_pin_setup = 0</text>
+      
+
+              <!-- EDGES -->
+              
+        <polyline points="158,65 187,65" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+      
+              
+        <polyline points="265,93 265,411" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+      
+              
+        <polyline points="205,445 140,445 140,120 215,120 215,93" fill="none" stroke="#DC2626" stroke-width="1.5"  marker-end="url(#arrowRed)" />
+        
+          <rect x="119" y="272" width="42" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="140" y="281" text-anchor="middle" dominant-baseline="middle" class="lbl-edge-red">Tidak</text>
+        
+      
+              
+        <polyline points="325,445 360,445 360,65 372,65" fill="none" stroke="#059669" stroke-width="1.5"  marker-end="url(#arrowGreen)" />
+        
+          <rect x="326.2" y="257" width="67.6" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="360" y="266" text-anchor="middle" dominant-baseline="middle" class="lbl-edge-green">Ya (Bind)</text>
+        
+      
+              
+        <polyline points="455,93 455,408" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+      
+
+              <!-- Password Check Branches -->
+              
+        <polyline points="520,445 600,445" fill="none" stroke="#DC2626" stroke-width="1.5"  marker-end="url(#arrowRed)" />
+        
+          <rect x="539" y="425" width="42" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="560" y="434" text-anchor="middle" dominant-baseline="middle" class="lbl-edge-red">Salah</text>
+        
+      
+              
+        <polyline points="665,482 665,515 415,515 415,93" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+          <rect x="499.8" y="507" width="80.4" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="540" y="516" text-anchor="middle" dominant-baseline="middle" class="lbl-edge">Tidak (<5x)</text>
+        
+      
+              
+        <polyline points="665,408 665,262" fill="none" stroke="#DC2626" stroke-width="1.5"  marker-end="url(#arrowRed)" />
+        
+          <rect x="628" y="337" width="74" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="665" y="346" text-anchor="middle" dominant-baseline="middle" class="lbl-edge-red">Ya (Kunci)</text>
+        
+      
+
+              <!-- Valid Login to PIN Setup Check -->
+              
+        <polyline points="455,482 455,528 775,528 775,255 800,255" fill="none" stroke="#059669" stroke-width="1.5"  marker-end="url(#arrowGreen)" />
+        
+          <rect x="594" y="520" width="42" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="615" y="529" text-anchor="middle" dominant-baseline="middle" class="lbl-edge-green">Valid</text>
+        
+      
+
+              <!-- PIN Setup Flow -->
+              
+        <polyline points="865,218 865,94" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+          <rect x="870.6" y="147" width="22.8" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="882" y="156" text-anchor="middle" dominant-baseline="middle" class="lbl-edge">Ya</text>
+        
+      
+              
+        <polyline points="952,65 985,65 985,445 952,445" fill="none" stroke="#334155" stroke-width="1.5"  marker-end="url(#arrow)" />
+        
+          <rect x="948" y="147" width="74" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="985" y="156" text-anchor="middle" dominant-baseline="middle" class="lbl-edge">Submit PIN</text>
+        
+      
+              
+        <polyline points="865,417 865,292" fill="none" stroke="#059669" stroke-width="1.5"  marker-end="url(#arrowGreen)" />
+        
+          <rect x="870.6" y="347" width="22.8" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="882" y="356" text-anchor="middle" dominant-baseline="middle" class="lbl-edge-green">OK</text>
+        
+      
+              
+        <polyline points="930,255 968,255 968,230 1002,230" fill="none" stroke="#059669" stroke-width="1.5"  marker-end="url(#arrowGreen)" />
+        
+          <rect x="944" y="207" width="42" height="16" rx="3" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="0.8" />
+          <text x="965" y="216" text-anchor="middle" dominant-baseline="middle" class="lbl-edge-green">Tidak</text>
+        
+      
+              
+        <polyline points="1085,258 1085,306" fill="none" stroke="#059669" stroke-width="1.5"  marker-end="url(#arrowGreen)" />
+        
+      
+            </svg>
+          
