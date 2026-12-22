@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { apiRequest, getApiBase, setApiBase } from '../api/client';
+import { apiRequest, getApiBase, isDemoMode, resetDemoDatabase, setApiBase, setDemoMode } from '../api/client';
 import { TopBrandLogo, Building2, Lock, Fingerprint, KeyRound, ShieldCheck, ShieldAlert, Sparkles, AlertTriangle, ArrowLeft } from './Icons';
 
 export function AuthScreens({ onAuthenticated, darkMode, setDarkMode }) {
@@ -483,6 +483,24 @@ export function AuthScreens({ onAuthenticated, darkMode, setDarkMode }) {
         </div>
 
         <div className={`text-center text-[10px] pt-5 space-y-2 ${mutedText}`}>
+          <div className="flex items-center justify-center gap-2 flex-wrap">
+            <span className={`px-2 py-0.5 rounded-full font-semibold ${isDemoMode() ? 'bg-emerald-500/15 text-emerald-600 dark:text-emerald-300' : 'bg-blue-500/15 text-blue-600 dark:text-blue-300'}`}>
+              {isDemoMode() ? 'Prototype Mode (Seeded DB)' : 'Live Backend Mode'}
+            </span>
+            {isDemoMode() && (
+              <button
+                type="button"
+                onClick={() => {
+                  resetDemoDatabase();
+                  setError('');
+                  setLockedMessage('');
+                }}
+                className="underline opacity-80 hover:opacity-100"
+              >
+                Reset Data Seed
+              </button>
+            )}
+          </div>
           <div>PT Teknologi Operator Prima • Argon2id • Hardware Keystore / TEE</div>
           <div>
             <button
@@ -490,11 +508,24 @@ export function AuthScreens({ onAuthenticated, darkMode, setDarkMode }) {
               onClick={() => setShowApiConfig(!showApiConfig)}
               className="underline opacity-80 hover:opacity-100"
             >
-              Server API: {getApiBase()}
+              Server API: {isDemoMode() ? 'In-Browser Seed' : getApiBase()}
             </button>
           </div>
           {showApiConfig && (
             <div className={`p-3 rounded-2xl border text-left space-y-2 ${cardSurface}`}>
+              <div className="flex items-center justify-between">
+                <span className="text-[10px] font-bold uppercase">Mode Koneksi</span>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setDemoMode(!isDemoMode());
+                    setShowApiConfig(false);
+                  }}
+                  className="px-2.5 py-1 rounded-lg bg-slate-800 text-white text-[10px] font-semibold"
+                >
+                  {isDemoMode() ? 'Pakai Live API' : 'Pakai Seed Prototype'}
+                </button>
+              </div>
               <label className="block text-[10px] font-bold uppercase">URL Backend API (Wi-Fi / LAN)</label>
               <div className="flex gap-1.5">
                 <input
@@ -507,6 +538,7 @@ export function AuthScreens({ onAuthenticated, darkMode, setDarkMode }) {
                   type="button"
                   onClick={() => {
                     setApiBase(apiUrlInput);
+                    setDemoMode(false);
                     setShowApiConfig(false);
                   }}
                   className="px-3 py-1.5 rounded-lg bg-[#0B1F3A] text-white text-[11px] font-bold"

@@ -1,8 +1,25 @@
+import { mockApiRequest, resetDemoDatabase } from './mockApi';
+
+export { resetDemoDatabase };
+
 const isNative =
   typeof window !== 'undefined' &&
   (window.Capacitor?.isNativePlatform?.() || window.location.protocol === 'capacitor:');
 
 const DEFAULT_API_BASE = isNative ? 'http://192.168.1.6:8090/api/v1' : '/api/v1';
+
+export function isDemoMode() {
+  if (typeof window === 'undefined') return true;
+  const override = localStorage.getItem('top_auth_demo_mode');
+  if (override === 'false') return false;
+  if (override === 'true') return true;
+  if (import.meta.env.VITE_DEMO_MODE === 'false') return false;
+  return true;
+}
+
+export function setDemoMode(enabled) {
+  localStorage.setItem('top_auth_demo_mode', enabled ? 'true' : 'false');
+}
 
 export function getApiBase() {
   return localStorage.getItem('top_auth_api_base') || DEFAULT_API_BASE;
@@ -26,6 +43,9 @@ export function getDeviceId() {
 }
 
 export async function apiRequest(path, options = {}) {
+  if (isDemoMode()) {
+    return mockApiRequest(path, options);
+  }
   const token = localStorage.getItem('top_auth_token');
   const headers = {
     'Content-Type': 'application/json',
